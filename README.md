@@ -94,8 +94,7 @@ Prueba de que el usuario puede descargar archivos del servidor TFTP.
   <img src="screenshots/screenshots (11).png" alt="Paso 11: PID asociado a vsftpd">
   <img src="screenshots/screenshots (12).png" alt="Paso 12: Upload a carpeta personal">
   <img src="screenshots/screenshots (13).png" alt="Paso 13: Conexión a TFTP">
-  <img src="screenshots/screenshots (14).png" alt="Paso 14: Download desde TFTP">
-
+  
 </div>
 
 > Las 14 capturas muestran el flujo completo: configuración de chroot, FTPS, TFTP, xinetd, status de servicios, conexiones con FileZilla y pruebas de upload/download.
